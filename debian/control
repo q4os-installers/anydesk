@@ -1,0 +1,12 @@
+Source: q4os-anydesk
+Section: none
+Priority: optional
+Maintainer: Q4OS Team <q4os@q4os.org>
+Build-Depends: debhelper (>= 9~), q4os-devpack-base, rsync
+Standards-Version: 3.8.4
+
+Package: q4os-anydesk
+Architecture: all
+Depends: libc6, gtk2-engines, anydesk
+Provides: q4os-anydesk
+Description: q4os-anydesk for Q4OS

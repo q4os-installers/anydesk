@@ -1,0 +1,23 @@
+#***q4os*setup*config*header*do*not*delete*it***#
+
+TEMPLATES_DIR="qinstaller_templates"
+
+PK_NAME="q4os-anydesk"
+APPNAME_DESC="AnyDesk"
+
+#-.deb entries
+APPLNK_ENTRY="0"
+DESKTOP_ENTRY="1"
+MENU_ENTRY="1"
+KEYRING_ENTRY="1"
+REG_ENTRY="1"
+UNINSTALL_ENTRY="1"
+APP_ICON="anydesk"
+APP_LINK="anydesk"
+APP_REPO="deb [signed-by=/usr/share/keyrings/q4a-anydesk.gpg] http://deb.anydesk.com/ all main"
+UNINST_ADPCKS="anydesk"
+
+#-.qsi entries
+PK_VERS="3.2-a2"
+Q4VER_MIN="3.0"
+QS_ARCHES="all"
